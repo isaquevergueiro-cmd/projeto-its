@@ -1,0 +1,44 @@
+project_id = "eidbmpjvkjywurbgiffq"
+
+[functions.get-flow-data]
+verify_jwt = false
+
+[functions.generate-mermaid]
+enabled = true
+verify_jwt = true
+import_map = "./functions/generate-mermaid/deno.json"
+# Uncomment to specify a custom file path to the entrypoint.
+# Supported file extensions are: .ts, .js, .mjs, .jsx, .tsx
+entrypoint = "./functions/generate-mermaid/index.ts"
+# Specifies static files to be bundled with the function. Supports glob patterns.
+# For example, if you want to serve static HTML pages in your function:
+# static_files = [ "./functions/generate-mermaid/*.html" ]
+
+[functions.analyze-drafts]
+verify_jwt = false
+
+[functions.agent-chat]
+verify_jwt = false
+
+[functions.evaluate-process]
+verify_jwt = false
+
+[functions.graph-analyze]
+verify_jwt = false
+
+[functions.rag-search]
+verify_jwt = false
+
+[functions.extract-it-from-pdf]
+verify_jwt = false
+
+[functions.analisar-it-rascunho]
+enabled = true
+verify_jwt = true
+import_map = "./functions/analisar-it-rascunho/deno.json"
+# Uncomment to specify a custom file path to the entrypoint.
+# Supported file extensions are: .ts, .js, .mjs, .jsx, .tsx
+entrypoint = "./functions/analisar-it-rascunho/index.ts"
+# Specifies static files to be bundled with the function. Supports glob patterns.
+# For example, if you want to serve static HTML pages in your function:
+# static_files = [ "./functions/analisar-it-rascunho/*.html" ]
